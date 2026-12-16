@@ -87,6 +87,10 @@ Please refer to the [self-hosting documentation](https://docs.papra.app/self-hos
 Contributions are welcome! Please refer to the [`CONTRIBUTING.md`](./CONTRIBUTING.md) file for guidelines on how to get started, report issues, and submit pull requests.
 You can find easy-to-pick-up tasks with the [`good first issue`](https://github.com/papra-hq/papra/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or [`PR welcome`](https://github.com/papra-hq/papra/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) labels.
 
+## Accessibility
+
+Papra aims to be usable by everyone, including people who use a screen reader, a keyboard only or magnification. See [`ACCESSIBILITY.md`](./.github/ACCESSIBILITY.md) for what we aim for, the known barriers and how to report a problem.
+
 ## License
 
 This project is licensed under the AGPL-3.0 License - see the [LICENSE](./LICENSE) file for details.
