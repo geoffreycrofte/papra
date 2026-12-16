@@ -55,8 +55,9 @@ export const OrganizationSettingsLayout: ParentComponent = (props) => {
                 class="text-muted-foreground"
                 as={A}
                 href={`/organizations/${params.organizationId}`}
+                aria-label={t('organization.settings.back')}
               >
-                <div class="i-tabler-arrow-left size-5" />
+                <div class="i-tabler-arrow-left size-5" aria-hidden="true" />
               </Button>
               <h1 class="text-base font-bold">{t('organization.settings.title')}</h1>
             </div>

@@ -36,6 +36,7 @@ export const SidenavLayout: ParentComponent<{
   header?: Component;
   topSection?: Component;
 }> = (props) => {
+  const { t } = useI18n();
   const [getIsSheetOpen, setIsSheetOpen] = createSignal(false);
   const location = useLocation();
 
@@ -58,10 +59,14 @@ export const SidenavLayout: ParentComponent<{
 
         <div class="flex items-center px-6 pt-4">
           <Sheet open={getIsSheetOpen()} onOpenChange={setIsSheetOpen}>
-            <SheetTrigger>
-              <Button variant="ghost" size="icon" class="lg:hidden mr-2">
-                <div class="i-tabler-menu-2 size-6" />
-              </Button>
+            <SheetTrigger
+              as={Button}
+              variant="ghost"
+              size="icon"
+              class="lg:hidden mr-2"
+              aria-label={t('layout.menu.open')}
+            >
+              <div class="i-tabler-menu-2 size-6" aria-hidden="true" />
             </SheetTrigger>
             <SheetContent side="left" class="bg-card p-0!">
               <props.sideNav />

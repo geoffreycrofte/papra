@@ -182,6 +182,7 @@ export const TagList: Component<{
   triggerClass?: string;
   organizationId: string;
 }> = (props) => {
+  const { t } = useI18n();
   const TagItem = (props.asLink ?? true) ? TagLink : TagComponent;
   // oxlint-disable-next-line no-unassigned-vars -- assigned via Solid ref binding in JSX
   let containerRef: HTMLDivElement | undefined;
@@ -201,13 +202,14 @@ export const TagList: Component<{
             <Button
               variant="outline"
               size="icon"
+              aria-label={t('tags.picker.trigger')}
               {...triggerProps}
               class={cn(
                 'size-7 text-muted-foreground/30 hover:text-muted-foreground rounded-lg',
                 props.triggerClass,
               )}
             >
-              <div class="i-tabler-plus size-4" />
+              <div class="i-tabler-plus size-4" aria-hidden="true" />
             </Button>
           )}
         />

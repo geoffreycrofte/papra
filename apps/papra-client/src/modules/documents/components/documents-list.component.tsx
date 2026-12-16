@@ -52,9 +52,8 @@ const selectionColumn: ColumnDef<Document> = {
           props.table.getIsSomePageRowsSelected() && !props.table.getIsAllPageRowsSelected()
         }
         onChange={(value) => props.table.toggleAllPageRowsSelected(value)}
-        aria-label={t('documents.list.select.all')}
       >
-        <CheckboxControl />
+        <CheckboxControl inputProps={{ 'aria-label': t('documents.list.select.all') }} />
       </Checkbox>
     );
   },
@@ -65,9 +64,12 @@ const selectionColumn: ColumnDef<Document> = {
       <Checkbox
         checked={props.row.getIsSelected()}
         onChange={(value) => props.row.toggleSelected(value)}
-        aria-label={t('documents.list.select.row')}
       >
-        <CheckboxControl />
+        <CheckboxControl
+          inputProps={{
+            'aria-label': t('documents.list.select.row', { name: props.row.original.name }),
+          }}
+        />
       </Checkbox>
     );
   },

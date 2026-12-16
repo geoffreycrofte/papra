@@ -56,10 +56,14 @@ const AdminLayout: ParentComponent = (props) => {
       <div class="flex-1 flex flex-col min-h-0 min-w-0">
         <header class="h-14 flex items-center px-4 justify-between">
           <Sheet>
-            <SheetTrigger>
-              <Button variant="ghost" size="icon" class="md:hidden mr-2">
-                <div class="i-tabler-menu-2 size-6" />
-              </Button>
+            <SheetTrigger
+              as={Button}
+              variant="ghost"
+              size="icon"
+              class="md:hidden mr-2"
+              aria-label={t('layout.menu.open')}
+            >
+              <div class="i-tabler-menu-2 size-6" aria-hidden="true" />
             </SheetTrigger>
             <SheetContent side="left" class="bg-card p-0!">
               {sidenav()}

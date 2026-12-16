@@ -249,6 +249,7 @@ export const translations: Partial<TranslationsDictionary> = {
   'organizations.create-first.user-name': "{{ name }}'s organisation",
 
   'organization.settings.title': "Paramètres de l'organisation",
+  'organization.settings.back': "Retour à l'organisation",
   'organization.settings.page.title': "Paramètres de l'organisation",
   'organization.settings.page.description': 'Gérez les paramètres de votre organisation ici.',
   'organization.settings.name.title': "Nom de l'organisation",
@@ -420,6 +421,7 @@ export const translations: Partial<TranslationsDictionary> = {
   'documents.actions.cancel': 'Annuler',
   'documents.actions.save': 'Enregistrer',
   'documents.actions.saving': 'Enregistrement...',
+  'documents.actions.menu': 'Actions pour {{ name }}',
   'documents.content.alert':
     "Le contenu du document est automatiquement extrait du document lors de l'import. Il est uniquement utilisé pour la recherche et l'indexation.",
   'documents.content.empty-placeholder':
@@ -449,7 +451,7 @@ export const translations: Partial<TranslationsDictionary> = {
   'documents.import.drop-area.description': 'Glissez-déposez des fichiers ici pour les importer',
 
   'documents.list.select.all': 'Sélectionner toutes les lignes de cette page',
-  'documents.list.select.row': 'Sélectionner la ligne',
+  'documents.list.select.row': 'Sélectionner {{ name }}',
 
   'custom-properties.types.text': 'Texte',
   'custom-properties.types.number': 'Nombre',
@@ -757,6 +759,8 @@ export const translations: Partial<TranslationsDictionary> = {
   'tags.create': 'Créer un tag',
   'tags.update': 'Mettre à jour un tag',
   'tags.delete': 'Supprimer un tag',
+  'tags.table.actions.edit': 'Modifier le tag {{ name }}',
+  'tags.table.actions.delete': 'Supprimer le tag {{ name }}',
   'tags.delete.confirm.title': 'Supprimer un tag',
   'tags.delete.confirm.message':
     'Êtes-vous sûr de vouloir supprimer le tag "{{ name }}" ? Supprimer un tag supprimera toutes les règles de catégorisation qui l\'utilisent.',
@@ -786,6 +790,7 @@ export const translations: Partial<TranslationsDictionary> = {
   'tags.picker.filter-placeholder': 'Filtrer les tags...',
   'tags.picker.create-new-with-name': 'Créer un nouveau tag "{{ name }}"',
   'tags.picker.create-new': 'Créer un nouveau tag',
+  'tags.picker.trigger': 'Ajouter ou retirer des tags',
   'document-views.create': 'Créer une vue',
   'document-views.save-as-view': 'Enregistrer la requête comme vue',
   'document-views.update': 'Mettre à jour la vue',
@@ -1042,6 +1047,7 @@ export const translations: Partial<TranslationsDictionary> = {
   // Navigation
 
   'layout.menu.home': 'Accueil',
+  'layout.menu.open': 'Ouvrir le menu',
   'layout.menu.documents': 'Documents',
   'layout.menu.tags': 'Tags',
   'layout.menu.custom-properties': 'Propriétés personnalisées',

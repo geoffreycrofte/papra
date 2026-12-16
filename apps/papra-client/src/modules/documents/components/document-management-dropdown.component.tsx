@@ -46,9 +46,14 @@ export const DocumentManagementDropdown: Component<{ document: Document }> = (pr
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        as={(props: DropdownMenuSubTriggerProps) => (
-          <Button variant="ghost" size="icon" {...props}>
-            <div class="i-tabler-dots-vertical size-4" />
+        as={(triggerProps: DropdownMenuSubTriggerProps) => (
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label={t('documents.actions.menu', { name: props.document.name })}
+            {...triggerProps}
+          >
+            <div class="i-tabler-dots-vertical size-4" aria-hidden="true" />
           </Button>
         )}
       />

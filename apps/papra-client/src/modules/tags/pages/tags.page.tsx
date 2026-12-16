@@ -427,8 +427,14 @@ export const TagsPage: Component = () => {
           <div class="flex gap-2 justify-end">
             <UpdateTagModal organizationId={params.organizationId} tag={data.row.original}>
               {(props) => (
-                <Button size="icon" variant="outline" class="size-7" {...props}>
-                  <div class="i-tabler-edit size-4" />
+                <Button
+                  size="icon"
+                  variant="outline"
+                  class="size-7"
+                  aria-label={t('tags.table.actions.edit', { name: data.row.original.name })}
+                  {...props}
+                >
+                  <div class="i-tabler-edit size-4" aria-hidden="true" />
                 </Button>
               )}
             </UpdateTagModal>
@@ -438,8 +444,9 @@ export const TagsPage: Component = () => {
               variant="outline"
               class="size-7 text-red"
               onClick={async () => del({ tag: data.row.original })}
+              aria-label={t('tags.table.actions.delete', { name: data.row.original.name })}
             >
-              <div class="i-tabler-trash size-4" />
+              <div class="i-tabler-trash size-4" aria-hidden="true" />
             </Button>
           </div>
         ),

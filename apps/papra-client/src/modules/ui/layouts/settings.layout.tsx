@@ -37,8 +37,15 @@ export const SettingsLayout: ParentComponent = (props) => {
           mainMenu={getMainMenuItems()}
           header={() => (
             <div class="pl-6 py-3 border-b border-b-border flex items-center gap-1">
-              <Button variant="ghost" size="icon" class="text-muted-foreground" as={A} href="/">
-                <div class="i-tabler-arrow-left size-5" />
+              <Button
+                variant="ghost"
+                size="icon"
+                class="text-muted-foreground"
+                as={A}
+                href="/"
+                aria-label={t('common.back-to-home')}
+              >
+                <div class="i-tabler-arrow-left size-5" aria-hidden="true" />
               </Button>
               <h1 class="text-lg font-bold">{t('layout.menu.settings')}</h1>
             </div>

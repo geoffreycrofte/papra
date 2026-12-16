@@ -237,6 +237,7 @@ export const translations = {
   'organizations.create-first.user-name': "{{ name }}'s organization",
 
   'organization.settings.title': 'Organization Settings',
+  'organization.settings.back': 'Back to the organization',
   'organization.settings.page.title': 'Organization settings',
   'organization.settings.page.description': 'Manage your organization settings here.',
   'organization.settings.name.title': 'Organization name',
@@ -424,6 +425,7 @@ export const translations = {
   'documents.actions.cancel': 'Cancel',
   'documents.actions.save': 'Save',
   'documents.actions.saving': 'Saving...',
+  'documents.actions.menu': 'Actions for {{ name }}',
   'documents.reprocess.action': 'Reprocess document',
   'documents.reprocess.confirm.title': 'Reprocess document?',
   'documents.reprocess.confirm.description':
@@ -464,7 +466,7 @@ export const translations = {
   'documents.import.drop-area.description': 'Drag and drop files here to import them',
 
   'documents.list.select.all': 'Select all rows on this page',
-  'documents.list.select.row': 'Select row',
+  'documents.list.select.row': 'Select {{ name }}',
 
   'custom-properties.types.text': 'Text',
   'custom-properties.types.number': 'Number',
@@ -770,6 +772,8 @@ export const translations = {
   'tags.create': 'Create tag',
   'tags.update': 'Update tag',
   'tags.delete': 'Delete tag',
+  'tags.table.actions.edit': 'Edit tag {{ name }}',
+  'tags.table.actions.delete': 'Delete tag {{ name }}',
   'tags.delete.confirm.title': 'Delete tag',
   'tags.delete.confirm.message':
     'Are you sure you want to delete the tag "{{ name }}"? Deleting a tag will remove it from all documents.',
@@ -799,6 +803,7 @@ export const translations = {
   'tags.picker.filter-placeholder': 'Filter tags...',
   'tags.picker.create-new-with-name': 'Create new tag "{{ name }}"',
   'tags.picker.create-new': 'Create new tag',
+  'tags.picker.trigger': 'Add or remove tags',
 
   // Document views
 
@@ -1053,6 +1058,7 @@ export const translations = {
   // Navigation
 
   'layout.menu.home': 'Home',
+  'layout.menu.open': 'Open menu',
   'layout.menu.documents': 'Documents',
   'layout.menu.tags': 'Tags',
   'layout.menu.custom-properties': 'Custom Properties',
