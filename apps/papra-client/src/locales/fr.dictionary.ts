@@ -1041,6 +1041,9 @@ export const translations: Partial<TranslationsDictionary> = {
 
   // Navigation
 
+  'layout.navigation.main': 'Principale',
+  'layout.navigation.secondary': 'Secondaire',
+  'layout.skip-to-content': 'Aller au contenu',
   'layout.menu.home': 'Accueil',
   'layout.menu.documents': 'Documents',
   'layout.menu.tags': 'Tags',

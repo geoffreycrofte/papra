@@ -31,6 +31,25 @@ export const LanguageSwitcher: Component = () => {
   );
 };
 
+const mainContentId = 'main-content';
+
+export const SkipToContentLink: Component = () => {
+  const { t } = useI18n();
+
+  return (
+    <a
+      href={`#${mainContentId}`}
+      class="fixed top-2 left-2 z-50 px-4 py-2 rounded-md bg-background text-foreground text-sm font-medium border shadow -translate-y-[calc(100%+1rem)] focus:(translate-y-0 outline-none ring-1.5 ring-ring)"
+      onClick={(event) => {
+        event.preventDefault();
+        document.getElementById(mainContentId)?.focus();
+      }}
+    >
+      {t('layout.skip-to-content')}
+    </a>
+  );
+};
+
 export const SidenavLayout: ParentComponent<{
   sideNav: Component;
   header?: Component;
@@ -49,6 +68,7 @@ export const SidenavLayout: ParentComponent<{
 
   return (
     <div class="flex flex-row h-screen min-h-0">
+      <SkipToContentLink />
       <div class="w-280px border-r border-r-border  flex-shrink-0 hidden lg:block bg-card">
         <props.sideNav />
       </div>
@@ -70,7 +90,13 @@ export const SidenavLayout: ParentComponent<{
 
           {props.header && <props.header />}
         </div>
-        <div class="flex-1 overflow-auto max-w-screen">{props.children}</div>
+        <main
+          id={mainContentId}
+          tabIndex={-1}
+          class="flex-1 overflow-auto max-w-screen focus-visible:outline-none"
+        >
+          {props.children}
+        </main>
       </div>
     </div>
   );

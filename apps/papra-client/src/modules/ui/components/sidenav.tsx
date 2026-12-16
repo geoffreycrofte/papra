@@ -1,6 +1,7 @@
 import type { Component, ComponentProps, JSX } from 'solid-js';
 import { A } from '@solidjs/router';
-import { For } from 'solid-js';
+import { createUniqueId, For } from 'solid-js';
+import { useI18n } from '@/modules/i18n/i18n.provider';
 import { cn } from '@/modules/shared/style/cn';
 import { Button } from './button';
 
@@ -46,6 +47,8 @@ export const SideNav: Component<{
   footer?: Component;
   preFooter?: Component;
 }> = (props) => {
+  const { t } = useI18n();
+
   return (
     <div class="flex h-full">
       {(props.header || props.mainMenu || props.footerMenu || props.footer || props.preFooter) && (
@@ -53,21 +56,32 @@ export const SideNav: Component<{
           {props.header && <props.header />}
 
           <For each={props.mainMenu}>
-            {(section) => (
-              <div class="mt-4 px-4">
-                {section.label && (
-                  <div class="flex items-center justify-between pl-3 mb-2">
-                    <div class="text-xs font-medium text-muted-foreground/70 uppercase tracking-wider">
-                      {section.label}
+            {(section) => {
+              const labelId = createUniqueId();
+
+              return (
+                <div class="mt-4 px-4">
+                  {section.label && (
+                    <div class="flex items-center justify-between pl-3 mb-2">
+                      <div
+                        id={labelId}
+                        class="text-xs font-medium text-muted-foreground/70 uppercase tracking-wider"
+                      >
+                        {section.label}
+                      </div>
+                      {section.action}
                     </div>
-                    {section.action}
-                  </div>
-                )}
-                <nav class="flex flex-col gap-0.5">
-                  <For each={section.items}>{(menuItem) => <MenuItemButton {...menuItem} />}</For>
-                </nav>
-              </div>
-            )}
+                  )}
+                  <nav
+                    class="flex flex-col gap-0.5"
+                    aria-labelledby={section.label ? labelId : undefined}
+                    aria-label={section.label ? undefined : t('layout.navigation.main')}
+                  >
+                    <For each={section.items}>{(menuItem) => <MenuItemButton {...menuItem} />}</For>
+                  </nav>
+                </div>
+              );
+            }}
           </For>
 
           <div class="flex-1" />
@@ -75,7 +89,7 @@ export const SideNav: Component<{
           {props.preFooter && <props.preFooter />}
 
           {props.footerMenu && (
-            <nav class="flex flex-col gap-0.5 px-4">
+            <nav class="flex flex-col gap-0.5 px-4" aria-label={t('layout.navigation.secondary')}>
               <For each={props.footerMenu}>{(menuItem) => <MenuItemButton {...menuItem} />}</For>
             </nav>
           )}

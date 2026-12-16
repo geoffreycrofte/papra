@@ -1052,6 +1052,9 @@ export const translations = {
 
   // Navigation
 
+  'layout.navigation.main': 'Main',
+  'layout.navigation.secondary': 'Secondary',
+  'layout.skip-to-content': 'Skip to content',
   'layout.menu.home': 'Home',
   'layout.menu.documents': 'Documents',
   'layout.menu.tags': 'Tags',
