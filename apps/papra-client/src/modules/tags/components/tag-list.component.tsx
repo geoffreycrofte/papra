@@ -203,7 +203,7 @@ export const TagList: Component<{
               size="icon"
               {...triggerProps}
               class={cn(
-                'size-7 text-muted-foreground/30 hover:text-muted-foreground rounded-lg',
+                'size-7 text-muted-foreground hover:text-foreground rounded-lg',
                 props.triggerClass,
               )}
             >

@@ -21,7 +21,7 @@ const PropertyRow: Component<{ label: string; value?: string | number | null; na
       <dd class="text-sm col-span-2">
         <Show
           when={props.value != null && props.value !== ''}
-          fallback={<span class="text-xs text-muted-foreground/60">{props.naText}</span>}
+          fallback={<span class="text-xs text-muted-foreground">{props.naText}</span>}
         >
           {props.value}
         </Show>

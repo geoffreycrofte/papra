@@ -89,7 +89,7 @@ export const documentDateColumn: ColumnDef<Document> = {
       <span class="text-muted-foreground hidden sm:block">
         <Show
           when={value}
-          fallback={<span class="text-muted-foreground/50">{t('documents.info.no-date')}</span>}
+          fallback={<span class="text-muted-foreground">{t('documents.info.no-date')}</span>}
         >
           {(date) => <RelativeTime date={date()} />}
         </Show>

@@ -57,7 +57,7 @@ export const SideNav: Component<{
               <div class="mt-4 px-4">
                 {section.label && (
                   <div class="flex items-center justify-between pl-3 mb-2">
-                    <div class="text-xs font-medium text-muted-foreground/70 uppercase tracking-wider">
+                    <div class="text-xs font-medium text-muted-foreground uppercase tracking-wider">
                       {section.label}
                     </div>
                     {section.action}
