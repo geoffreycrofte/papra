@@ -90,6 +90,7 @@ You can find easy-to-pick-up tasks with the [`good first issue`](https://github.
 ## Accessibility
 
 Papra aims to be usable by everyone, including people who use a screen reader, a keyboard only or magnification. See [`ACCESSIBILITY.md`](./.github/ACCESSIBILITY.md) for what we aim for, the known barriers and how to report a problem.
+First review contributed by [Geoffrey Crofte](https://github.com/geoffreycrofte) with [CheckFox](https://checkfox.eu).
 
 ## License
 
